@@ -45,4 +45,4 @@ Les téléphones se trouvent grâce au relais public gratuit de PeerJS, puis com
 ## Crédits
 
 - [three.js](https://threejs.org) (MIT) et [PeerJS](https://peerjs.com) (MIT, `lib/peerjs-LICENSE.txt`).
-- Voix de synthèse créées avec les voix françaises de [Piper](https://github.com/rhasspy/piper) (SIWIS, CC BY 4.0 ; UPMC, CC BY-SA 4.0 ; Tom, AGPLv3 ; Miro, voir sa fiche) et [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0), puis transformées. Vérifier ces licences avant tout usage commercial.
+- Voix de synthèse créées avec les voix françaises de [Piper](https://github.com/rhasspy/piper) (SIWIS, CC BY 4.0 ; UPMC, CC BY-SA 4.0 ; Tom, AGPLv3) et [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0), puis transformées. Vérifier ces licences avant tout usage commercial.
