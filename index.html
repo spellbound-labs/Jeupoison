@@ -21,6 +21,8 @@ button:focus-visible{outline:4px solid #fff;outline-offset:3px}
 @keyframes wob{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg) scale(1.03)}}
 .pop{animation:pop .32s ease-out both}
 .big{font-family:'Lilita One','Baloo 2',sans-serif;font-weight:400;border-radius:999px;padding:.5em 1.3em .55em;font-size:28px;color:#fff;background:linear-gradient(#ff5b68,var(--red));box-shadow:0 6px 0 var(--red2),0 12px 24px rgba(0,0,0,.35),inset 0 3px 0 rgba(255,255,255,.35);text-shadow:0 2px 0 var(--red2)}
+.big.sun small{display:block;font:700 15px/1.2 'Baloo 2',sans-serif;margin-top:2px}#menu .how{margin-top:18px}
+.big.sun{background:linear-gradient(#ffd95a,var(--gold));color:#4a2a00;box-shadow:0 6px 0 var(--gold2),0 12px 24px rgba(0,0,0,.3),inset 0 3px 0 rgba(255,255,255,.45);text-shadow:none}
 .big:active{transform:translateY(5px);box-shadow:0 1px 0 var(--red2),inset 0 3px 0 rgba(255,255,255,.3)}
 .big.alt{background:linear-gradient(#35b86d,var(--green));box-shadow:0 6px 0 var(--green2),0 12px 24px rgba(0,0,0,.3),inset 0 3px 0 rgba(255,255,255,.35);text-shadow:0 2px 0 var(--green2)}
 @media (orientation:landscape) and (max-height:520px){#menu .how{display:none}}
@@ -151,7 +153,7 @@ button:focus-visible{outline:4px solid #fff;outline-offset:3px}
 <div id="bubs"></div>
 <div id="dlg" class="hide"></div>
 <div id="sheet" class="sheet hide"></div>
-<div id="menu" class="ov hide"><div class="card"><h2>Pause</h2><ul class="how"><li>Glisse le pouce gauche pour marcher. Lily, elle, va là où on touche l'écran.</li><li>Le gros bouton rond attaque, ou agit quand tu es près de quelque chose.</li><li>Le carlin : appelle-le, puis appuie encore pour qu'il renifle un trésor.</li><li>Un copain est loin ? Touche son nom, en haut à gauche, pour le téléporter.</li></ul><div class="col"><button class="big" id="resume">Reprendre</button><button class="big alt" id="quit">Revenir à l'accueil</button></div><p id="codeM" class="hide"></p></div></div>
+<div id="menu" class="ov hide"><div class="card"><h2>Pause</h2><div class="col"><button class="big" id="resume">Reprendre</button><button class="big sun" id="stuck">Je suis bloqué<small>Retour au début de la zone</small></button><button class="big alt" id="quit">Revenir à l'accueil</button></div><p id="codeM" class="hide"></p><ul class="how"><li>Glisse le pouce gauche pour marcher. Lily, elle, va là où on touche l'écran.</li><li>Le gros bouton rond attaque, ou agit quand tu es près de quelque chose.</li><li>Le carlin : appelle-le, puis appuie encore pour qu'il renifle un trésor.</li><li>Un copain est loin ? Touche son nom, en haut à gauche, pour le téléporter.</li></ul></div></div>
 <div id="end" class="ov hide"></div>
 <div id="fade"><span id="fadeT"></span><small id="loadG"></small></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -167,6 +169,6 @@ button:focus-visible{outline:4px solid #fff;outline-offset:3px}
 <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8l-6 5v-5H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" fill="#fff"/><circle cx="8" cy="10.500" r="1.500" fill="#7a2a6a"/><circle cx="12" cy="10.500" r="1.500" fill="#7a2a6a"/><circle cx="16" cy="10.500" r="1.500" fill="#7a2a6a"/></symbol><symbol id="i-bolt" viewBox="0 0 48 48"><path d="M24 4l17 10v20L24 44 7 34V14z" fill="#ffc52e" stroke="#8a4b00" stroke-width="3" stroke-linejoin="round"/><circle cx="24" cy="24" r="8" fill="#5b2a00"/></symbol><symbol id="i-potion" viewBox="0 0 48 48"><path d="M19 4h10v10c8 3 12 9 12 16 0 9-8 15-17 15S7 39 7 30c0-7 4-13 12-16z" fill="url(#g1)" stroke="#8a4b00" stroke-width="2.600"/><path d="M24 22l2.500 5.500 6 .5-4.500 4 1.500 6-5.500-3-5.500 3 1.500-6-4.500-4 6-.5z" fill="#fff8d8"/></symbol></defs></svg>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}</script>
 <script>addEventListener('error',()=>{const l=document.getElementById('load');if(!l.classList.contains('hide'))l.textContent="Le jeu n'a pas pu se charger. Vérifie la connexion, puis recharge la page."},true)</script>
-<script type="module" src="js/game.js"></script>
+<script type="module" src="js/game.js?v=3"></script>
 </body>
 </html>
